@@ -1,10 +1,51 @@
---- a/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in	2020-06-02 10:24:55.000000000 -0500
-+++ b/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in	2024-09-01 17:53:37.406766352 -0500
-@@ -149,6 +149,7 @@
-     <content_attribute id="money-purchasing">none</content_attribute>
-     <content_attribute id="money-gambling">none</content_attribute>
-   </content_rating>
-+  <launchable type="desktop-id">com.github.muriloventuroso.givemelyrics.desktop</launchable>
-   <developer_name>Murilo Venturoso</developer_name>
+From 05e565705b72681d3301755e9aa283cd5c2314d7 Mon Sep 17 00:00:00 2001
+From: Sabri Ünal <yakushabb@gmail.com>
+Date: Thu, 10 Dec 2026 23:31:38 +0300
+Subject: [PATCH] Fix appdata paper cuts
+
+---
+ data/com.github.muriloventuroso.givemelyrics.appdata.xml.in | 7 ++-----
+ data/com.github.muriloventuroso.givemelyrics.desktop.in     | 2 +-
+ 2 files changed, 3 insertions(+), 6 deletions(-)
+
+diff --git a/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in b/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in
+index face2cb..8393046 100644
+--- a/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in
++++ b/data/com.github.muriloventuroso.givemelyrics.appdata.xml.in
+@@ -104,11 +104,6 @@
+       </description>
+     </release>
+   </releases>
+-  <categories>
+-    <category>Publishing</category>
+-    <category>Office</category>
+-    <category>Utility</category>
+-  </categories>
+   <screenshots>
+     <screenshot type="default">
+       <image>https://raw.githubusercontent.com/muriloventuroso/givemelyrics/master/data/screenshot.png</image>
+@@ -153,6 +148,8 @@
    <url type="homepage">https://github.com/muriloventuroso/givemelyrics</url>
    <url type="bugtracker">https://github.com/muriloventuroso/givemelyrics/issues</url>
+   <url type="translate">https://hosted.weblate.org/projects/givemelyrics/</url>
++  <url type="vcs-browser">https://github.com/muriloventuroso/givemelyrics</url>
++  <launchable type="desktop-id">com.github.muriloventuroso.givemelyrics.desktop</launchable>
+   <custom>
+     <value key="x-appcenter-color-primary">#F6546A</value>
+     <value key="x-appcenter-color-primary-text">#fff</value>
+diff --git a/data/com.github.muriloventuroso.givemelyrics.desktop.in b/data/com.github.muriloventuroso.givemelyrics.desktop.in
+index 68a11f7..122aadc 100644
+--- a/data/com.github.muriloventuroso.givemelyrics.desktop.in
++++ b/data/com.github.muriloventuroso.givemelyrics.desktop.in
+@@ -2,7 +2,7 @@
+ Name=Give Me Lyrics
+ GenericName=Give Me Lyrics
+ Comment=See the lyrics of the song that is playing.
+-Categories=GTK;Audio;
++Categories=AudioVideo;Audio;Music;Utility;GTK;
+ Exec=com.github.muriloventuroso.givemelyrics
+ Icon=com.github.muriloventuroso.givemelyrics
+ Terminal=false
+--
+libgit2 1.9.7
+
